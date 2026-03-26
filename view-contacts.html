@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Contacts</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="top-nav">
+    <h2>Employee System</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="new-contact.html">New Contact</a></li>
+        <li><a href="view-contacts.html" class="active">View All Contacts</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h2>All Employees</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Department</th>
+            <th>Actions</th>
+        </tr>
+
+        <tr>
+            <td>Justus Korir</td>
+            <td>sikutambui3@gmail.com</td>
+            <td>0712345678</td>
+            <td>IT</td>
+            <td>
+                <button onclick="showDetails()">Details</button>
+                <button onclick="editContact()">Edit</button>
+                <button onclick="deleteContact()">Delete</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Jason Ngare</td>
+            <td>jason49@gmail.com</td>
+            <td>0717998765</td>
+            <td>Accounts</td>
+            <td>
+                <button onclick="showDetails()">Details</button>
+                <button onclick="editContact()">Edit</button>
+                <button onclick="deleteContact()">Delete</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Erick Kamau</td>
+            <td>erick50@gmail.com</td>
+            <td>0779064367</td>
+            <td>Human Resources</td>
+            <td>
+                <button onclick="showDetails()">Details</button>
+                <button onclick="editContact()">Edit</button>
+                <button onclick="deleteContact()">Delete</button>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
